@@ -1,0 +1,4 @@
+(library
+ (name repowatch)
+ (public_name repowatch)
+ (libraries jsont jsont.bytesrw eio xdge tomlt tomlt.bytesrw logs fmt ptime ptime.clock.os requests unix))

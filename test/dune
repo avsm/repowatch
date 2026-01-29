@@ -1,0 +1,7 @@
+(test
+ (name test_codec)
+ (libraries repowatch eio_main))
+
+(test
+ (name test_week)
+ (libraries repowatch))
